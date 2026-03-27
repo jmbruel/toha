@@ -56,5 +56,8 @@
     "typeit": "^8.8.7"
   },
   "name": "toha",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/hugoautogen"
+  ]
 }
